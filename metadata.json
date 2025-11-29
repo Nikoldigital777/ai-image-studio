@@ -1,0 +1,5 @@
+{
+  "name": "AI Image Editor",
+  "description": "A personal AI-powered image editing tool for managing multiple brands. Upload a reference photo, describe changes, and generate multiple variations with a premium, dark, glass-morphism interface.",
+  "requestFramePermissions": []
+}
